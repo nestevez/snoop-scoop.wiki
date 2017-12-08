@@ -9,3 +9,11 @@ Welcome to the snoop-scoop wiki!
 
 ## Reference:
 [Part of speech notation reference](http://www.ling.upenn.edu/courses/Fall_2003/ling001/penn_treebank_pos.html)  
+
+## Planned App Structure
+* User defines preferred privacy options.
+* Extension scrapes & cleans text of privacy policy
+* Analysis module parses privacy policy using Natural Language Processing
+* Analysis module takes parsed privacy policy and categorizes it for each of the user's privacy options based on a trained machine learning algorithm (TBD).
+* Policy is scored based on how well it meets the users preferences.
+* Extension displays policy rating, both aggregate and by topic.
