@@ -17,3 +17,5 @@
 * [Storage](https://developer.chrome.com/extensions/storage) - allows extension to access changes to user data
 
 * [Tabs](https://developer.chrome.com/extensions/tabs) - allows interaction with the browser's tabs  
+
+* [Web Navigation](https://developer.chrome.com/extensions/webNavigation) - allows scripts to load at different times during a webpage's loading
