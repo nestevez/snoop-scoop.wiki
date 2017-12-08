@@ -17,3 +17,9 @@ Welcome to the snoop-scoop wiki!
 * Analysis module takes parsed privacy policy and categorizes it for each of the user's privacy options based on a trained machine learning algorithm (TBD).
 * Policy is scored based on how well it meets the users preferences.
 * Extension displays policy rating, both aggregate and by topic.
+
+## MVP Defined:
+* Chrome Extension
+* Hard Coded User preferences
+* Generates aggregate score based on # of matched preferences
+* Analysis based on GDPR compliance.
