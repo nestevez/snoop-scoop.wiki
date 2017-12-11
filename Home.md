@@ -3,6 +3,7 @@ Welcome to the snoop-scoop wiki!
 ## Tools:
 [MS Azure NLP](https://azure.microsoft.com/en-us/services/cognitive-services/text-analytics/)  
 * [related documentation](https://docs.microsoft.com/en-us/azure/cognitive-services/linguisticanalysisapi/home)  
+
 ~~[Stanford NLP for .NET](https://sergey-tihon.github.io/Stanford.NLP.NET/StanfordCoreNLP.html)~~  
 ~~[Google NLP service](https://cloud.google.com/natural-language/)~~  
 ~~[MS developer article on machine learning](https://msdn.microsoft.com/en-us/library/azure/dn905870.aspx)~~  
