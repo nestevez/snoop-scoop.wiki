@@ -11,7 +11,8 @@ Welcome to the snoop-scoop wiki!
 
 ## Reference:
 [Part of speech notation reference](http://www.ling.upenn.edu/courses/Fall_2003/ling001/penn_treebank_pos.html)  
-[EU GDPR privacy regulations](https://www.eugdpr.org/)
+[EU GDPR privacy regulations](https://www.eugdpr.org/)  
+[Naive Bayes for Machine Learning](https://machinelearningmastery.com/naive-bayes-for-machine-learning/)  
 
 ## Planned App Structure
 * User defines preferred privacy options.
