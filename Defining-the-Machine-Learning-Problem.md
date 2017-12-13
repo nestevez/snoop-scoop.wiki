@@ -18,6 +18,9 @@ A computer program is said to learn from a corpus of privacy policies from diffe
 * The locations of specific words in the privacy policy do not matter  
 * The user preference wording may not matter
 * The source of the policy does not matter  
+* The privacy policy will be input to the model as a string
+* The classification will be per preference, as a binary classification (yes/no)  
+
 
 ### Similar Problems  
 A spam filter which uses the user's "decision" for classification and predicts which other emails will also be considered spam.
@@ -25,11 +28,18 @@ A spam filter which uses the user's "decision" for classification and predicts w
 ***
 
 # Why does the problem need to be solved?  
+### Motivation  
+
+### Solution Benefits  
+
+### Solution Use  
 
 ***
 
 # How would I solve the problem?  
-
+### Data Collected  
+### Preparing the Data  
+### How to Solve the Problem
 
 ***
 
