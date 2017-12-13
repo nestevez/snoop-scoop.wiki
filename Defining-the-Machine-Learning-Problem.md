@@ -11,7 +11,16 @@ We need a program which will tell us if the privacy policy defined by a website 
 **Performance** (P): Classification accuracy, how many policies classified correctly out of all policies considered as a percentage.
 
 **Formalism as rewritten, with our problem:**  
-A computer program is said to learn from a corpus of privacy policies from different companies with respect to classifying whether or not they are conforming to the user's privacy preferences and it's classification accuracy, if its performance at classifying policies conformity, as measured by it's classification accuracy percentage, improves with a larger corpus of privacy policies.
+A computer program is said to learn from a corpus of privacy policies from different companies with respect to classifying whether or not they are conforming to the user's privacy preferences and it's classification accuracy, if its performance at classifying policies conformity, as measured by it's classification accuracy percentage, improves with a larger corpus of privacy policies.  
+
+### Assumptions  
+* The specific words used in the privacy policy matter
+* The locations of specific words in the privacy policy do not matter  
+* The user preference wording may not matter
+* The source of the policy does not matter  
+
+### Similar Problems  
+A spam filter which uses the user's "decision" for classification and predicts which other emails will also be considered spam.
 
 ***
 
